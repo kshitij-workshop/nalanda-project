@@ -1,36 +1,115 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Explore Nalanda - Tourism Website
 
-## Getting Started
+A responsive, multi-page tourism website promoting Nalanda, Bihar. This project serves as a digital guide for tourists, showcasing the historical significance, accommodation options, and local cuisine of the region.
 
-First, run the development server:
+![Explore Nalanda](https://images.unsplash.com/photo-1609766857041-ed402ea8069a?w=1200&q=80)
 
+## 🏛️ Features
+
+- **Landing Page** - Hero section with Nalanda ruins, about section, and top attractions
+- **Destinations** - Grid layout of famous places with filtering by category
+- **Hotels** - Accommodation listings with search, filters, and pricing
+- **Restaurants** - Local cuisine showcase with signature dishes
+- **Nearby** - Nearby destinations like Rajgir, Pawapuri with travel itineraries
+- **History** - Timeline of Nalanda's rich 1500+ year history
+
+## 🛠️ Tech Stack
+
+- **Framework**: Next.js 14 (App Router)
+- **Styling**: CSS Modules (Pure CSS, no UI libraries)
+- **Images**: Next.js Image Component for optimization
+- **Fonts**: Inter & Outfit from Google Fonts
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 18.17 or later
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone <your-repo-url>
+cd nalanda-tourism
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Install dependencies:
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+3. Run the development server:
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Learn More
+### Build for Production
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+npm start
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📁 Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+nalanda-tourism/
+├── app/
+│   ├── layout.js          # Root layout with Navbar & Footer
+│   ├── page.js             # Landing page
+│   ├── destinations/       # Tourist attractions page
+│   ├── hotels/             # Accommodations page
+│   ├── restaurants/        # Local cuisine page
+│   ├── nearby/             # Nearby destinations page
+│   └── history/            # Historical timeline page
+├── components/
+│   ├── Navbar/             # Sticky navigation
+│   ├── Footer/             # Site footer
+│   └── Cards/              # Reusable card components
+├── data/
+│   ├── destinations.json   # Tourist spots data
+│   ├── hotels.json         # Hotels data
+│   ├── dishes.json         # Food items data
+│   └── nearby.json         # Nearby places data
+└── public/
+    └── images/             # Static images
+```
 
-## Deploy on Vercel
+## 📱 Responsive Design
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The website is fully responsive and tested on:
+- 📱 Mobile (375px+)
+- 📱 Tablet (768px+)
+- 💻 Desktop (1024px+)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## ✨ Key Highlights
+
+- **Custom CSS** - No Bootstrap/MUI, demonstrating pure CSS skills
+- **Image Optimization** - Using Next.js `<Image />` component
+- **Client-Side Routing** - Seamless navigation between pages
+- **Sticky Navbar** - Fixed navigation with scroll effects
+- **Interactive Filters** - Category filters on destinations and restaurants
+- **Modern UI** - Glassmorphism, gradients, and micro-animations
+
+## 🎨 Design System
+
+### Colors
+- Primary: `#F5C518` (Golden Yellow)
+- Text: `#1A1A1A` (Near Black)
+- Background: `#FFFFFF`, `#F5F5F5`
+
+### Typography
+- Headings: Outfit
+- Body: Inter
+
+## 📄 License
+
+This project is created for internship submission purposes.
+
+---
+
+Made with ❤️ for Nalanda Tourism
